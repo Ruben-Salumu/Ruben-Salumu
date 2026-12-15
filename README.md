@@ -8,22 +8,27 @@ Passionné par le génie logiciel et l'intelligence artificielle, je conçois de
 • 🔭 En ce moment : Je développe des solutions logicielles complètes, des projets de Data Science et des agents IA / LLM (notamment spécialisés en droit congolais et OHADA). 
 
 • 💻 Approche technique : Développeur logiciel polyvalent, je m'adapte aux besoins de chaque architecture en travaillant avec plusieurs langages de programmation et frameworks modernes (Web, Mobile, IA).
+
 • 🤝 Ouvert aux collaborations : Projets autour du développement logiciel, de la Data Science, des LLM et du Deep Learning.
+
 • 💬 Discutons ensemble de : Architecture logicielle, Développement Full-Stack, Data Science, Agents IA / LLM, ou Design Graphique. 
+
 • 📫 Me contacter : rubensalumu70@gmail.com
+
 • 😄 Pronoms : Il/Lui
+
 • ⚡ Fun fact : En dehors du code, j'aime jouer au piano et chanter 🎹🎤
 
 ## 🛠️ Compétences techniques
 
 Domaine	Technologies & Outils
-Langages de programmation
-	Python, PHP, JavaScript / TypeScript, SQL, HTML5, CSS3
-Frameworks Web & Mobile
-	Django, Laravel, Flask, React Native (Expo)
-IA, Data Science & LLM
-	LLM / Agents IA, TensorFlow, Scikit-learn, NumPy, Pandas, Matplotlib
-Bases de données & DevOps
-	MySQL, SQLite, Git, GitHub Actions (CI/CD), Linux / VPS
+
+Langages de programmation : Python, PHP, JavaScript / TypeScript, SQL, HTML5, CSS3
+
+Frameworks Web & Mobile : Django, Laravel, Flask, React Native (Expo)
+
+IA, Data Science & LLM : LLM / Agents IA, TensorFlow, Scikit-learn, NumPy, Pandas, Matplotlib
+
+Bases de données & DevOps : MySQL, SQLite, Git, GitHub Actions (CI/CD), Linux / VPS
 Design Graphique
 	Adobe Photoshop, Illustrator, InDesign
