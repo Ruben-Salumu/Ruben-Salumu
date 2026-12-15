@@ -6,6 +6,7 @@ Passionné par le génie logiciel et l'intelligence artificielle, je conçois de
 ## 🚀 À propos de moi
 
 • 🔭 En ce moment : Je développe des solutions logicielles complètes, des projets de Data Science et des agents IA / LLM (notamment spécialisés en droit congolais et OHADA). 
+
 • 💻 Approche technique : Développeur logiciel polyvalent, je m'adapte aux besoins de chaque architecture en travaillant avec plusieurs langages de programmation et frameworks modernes (Web, Mobile, IA).
 • 🤝 Ouvert aux collaborations : Projets autour du développement logiciel, de la Data Science, des LLM et du Deep Learning.
 • 💬 Discutons ensemble de : Architecture logicielle, Développement Full-Stack, Data Science, Agents IA / LLM, ou Design Graphique. 
